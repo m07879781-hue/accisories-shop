@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لمعة | اكسسوارات</title>
+<meta name="claude:search" content="موقع محل اكسسوارات بالعربي: عرض منتجات (خواتم وسلاسل وأساور وحلقان وساعات) مع فلترة حسب النوع وسلة طلبات تُرسل عبر واتساب. يشبه متجرًا إلكترونيًا صغيرًا للمجوهرات والإكسسوارات.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;700&display=swap">
+<style>
+:root{--bg:#f8f5fb;--surface:#fff;--ink:#241838;--muted:#6b6280;--line:#e5dfee;--accent:#b88a2e;--accent-ink:#fff;--rose:#f0cdd6;--tile:#efe8f7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171020;--surface:#221832;--ink:#f3eefa;--muted:#a99fbd;--line:#352846;--accent:#d9ae55;--accent-ink:#1b1224;--rose:#5a3144;--tile:#2d2140}}
+:root[data-theme="dark"]{--bg:#171020;--surface:#221832;--ink:#f3eefa;--muted:#a99fbd;--line:#352846;--accent:#d9ae55;--accent-ink:#1b1224;--rose:#5a3144;--tile:#2d2140}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",Tahoma,Arial,sans-serif;line-height:1.7}
+h1,h2,h3{font-family:"Reem Kufi","Cairo",Tahoma,sans-serif;margin:0;line-height:1.25}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:"Reem Kufi",sans-serif;font-size:1.6rem;font-weight:700}
+button{font:inherit;cursor:pointer}
+.cartbtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:6px 16px;font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:48px 0 36px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem)}
+.hero p{color:var(--muted);max-width:30em;font-size:1.1rem;margin:14px 0 22px}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 24px;font-weight:700;text-decoration:none}
+.rings{position:relative;height:240px}
+.ring{position:absolute;border-radius:50%;border:14px solid var(--accent)}
+.r1{width:170px;height:170px;top:20px;inset-inline-start:30px}
+.r2{width:130px;height:130px;top:80px;inset-inline-start:140px;border-color:var(--rose)}
+.r3{width:70px;height:70px;top:10px;inset-inline-start:190px;border-width:8px;border-color:var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 22px}
+.chip{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 16px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;padding-bottom:40px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:140px;display:grid;place-items:center;font-size:3.4rem;background:var(--tile)}
+.info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.info h3{font-size:1.1rem}
+.info small{color:var(--muted)}
+.price{font-weight:700;margin-top:auto}
+.add{margin-top:8px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:8px;padding:4px;font-weight:600}
+.add:hover{background:var(--ink);color:var(--bg)}
+.about{background:var(--surface);border-block:1px solid var(--line);padding:36px 0}
+.about .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.about p{margin:4px 0 0;color:var(--muted)}
+footer{padding:28px 0 40px;color:var(--muted);text-align:center}
+aside{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(360px,100%);background:var(--surface);border-inline-end:1px solid var(--line);transform:translateX(100%);transition:transform .25s;z-index:10;display:flex;flex-direction:column;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+[dir="rtl"] aside{transform:translateX(-100%)}
+aside.open{transform:none!important}
+.items{flex:1;overflow:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;width:28px;height:28px}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:1.15rem;padding:12px 0}
+.empty{color:var(--muted);padding:24px 0}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.rings{display:none}}
+@media (prefers-reduced-motion:reduce){aside{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><span class="logo">لمعة</span><button class="cartbtn" id="open">السلة (<span id="count">0</span>)</button></div></header>
+
+<main>
+<section class="wrap hero">
+<div>
+<h1>اكسسوارات تكمّل إطلالتك كل يوم</h1>
+<p>خواتم وسلاسل وأساور وحلقان بتصميمات هادية وأسعار مناسبة. اختاري اللي يعجبك وابعتي طلبك على واتساب.</p>
+<a class="cta" href="#shop">تصفّحي المنتجات</a>
+</div>
+<div class="rings" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div></div>
+</section>
+
+<section class="wrap" id="shop">
+<h2>المنتجات</h2>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="about">
+<div class="wrap">
+<div><h3>خامات مضمونة</h3><p>ستانلس ستيل ومعدن مطلي ما بيغمّقش مع الاستخدام العادي.</p></div>
+<div><h3>توصيل لكل المحافظات</h3><p>الشحن بيتحدد حسب المحافظة وبنأكده معاكي على واتساب.</p></div>
+<div><h3>استبدال خلال 3 أيام</h3><p>لو المقاس أو الشكل مش مناسب، بنبدّلهولك.</p></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">لمعة للاكسسوارات · واتساب: 0100 000 0000</div></footer>
+
+<aside id="cart" aria-label="سلة الطلبات">
+<div class="row"><h3>سلة الطلبات</h3><button id="close" aria-label="إغلاق">✕</button></div>
+<div class="items" id="items"></div>
+<div class="total"><span>الإجمالي</span><span id="total">0 جنيه</span></div>
+<a class="cta" id="send" href="#" style="text-align:center">أرسلي الطلب على واتساب</a>
+</aside>
+
+<script>
+// غيّر الرقم ده برقم واتساب المحل (بصيغة دولية بدون +)
+var WHATSAPP = "201000000000";
+var PRODUCTS = [
+ {id:1,name:"خاتم فضي بسيط",cat:"خواتم",price:180,icon:"💍",note:"ستانلس ستيل"},
+ {id:2,name:"خاتم بحجر وردي",cat:"خواتم",price:240,icon:"💎",note:"مقاسات 6 – 9"},
+ {id:3,name:"سلسلة بحرف اسمك",cat:"سلاسل",price:320,icon:"📿",note:"اكتبي الحرف في الطلب"},
+ {id:4,name:"سلسلة لؤلؤ",cat:"سلاسل",price:390,icon:"🦪",note:"طول 45 سم"},
+ {id:5,name:"إسورة ذهبية رفيعة",cat:"أساور",price:210,icon:"✨",note:"مقاس قابل للتعديل"},
+ {id:6,name:"إسورة خرز ملوّن",cat:"أساور",price:120,icon:"🧿",note:"صناعة يدوية"},
+ {id:7,name:"حلق دائري كبير",cat:"حلقان",price:150,icon:"⭕",note:"خفيف الوزن"},
+ {id:8,name:"حلق نجمة",cat:"حلقان",price:130,icon:"⭐",note:"مناسب للبنوتات"},
+ {id:9,name:"ساعة كلاسيك",cat:"ساعات",price:650,icon:"⌚",note:"ضد رذاذ المية"},
+ {id:10,name:"طقم هدية صغير",cat:"أطقم",price:480,icon:"🎁",note:"سلسلة + حلق + علبة"}
+];
+var cats = ["الكل"].concat(PRODUCTS.map(function(p){return p.cat}).filter(function(c,i,a){return a.indexOf(c)===i}));
+var current = "الكل", cart = {};
+var $ = function(id){return document.getElementById(id)};
+
+function renderFilters(){
+  $("filters").innerHTML = cats.map(function(c){
+    return '<button class="chip" aria-pressed="'+(c===current)+'" data-cat="'+c+'">'+c+'</button>';
+  }).join("");
+}
+function renderGrid(){
+  $("grid").innerHTML = PRODUCTS.filter(function(p){return current==="الكل"||p.cat===current}).map(function(p){
+    return '<article class="card"><div class="pic" aria-hidden="true">'+p.icon+'</div><div class="info"><h3>'+p.name+'</h3><small>'+p.note+'</small><span class="price">'+p.price+' جنيه</span><button class="add" data-add="'+p.id+'">أضيفي للسلة</button></div></article>';
+  }).join("");
+}
+function renderCart(){
+  var ids = Object.keys(cart), total = 0, n = 0;
+  $("items").innerHTML = ids.length ? ids.map(function(id){
+    var p = PRODUCTS.filter(function(x){return x.id==id})[0], q = cart[id];
+    total += p.price*q; n += q;
+    return '<div class="row"><span>'+p.name+'<br><small>'+(p.price*q)+' جنيه</small></span><span><button data-dec="'+id+'" aria-label="تقليل">−</button> '+q+' <button data-inc="'+id+'" aria-label="زيادة">+</button></span></div>';
+  }).join("") : '<div class="empty">السلة فاضية. أضيفي منتج من القائمة.</div>';
+  $("count").textContent = n;
+  $("total").textContent = total + " جنيه";
+  var msg = "أهلًا، عايزة أطلب:\n" + ids.map(function(id){
+    var p = PRODUCTS.filter(function(x){return x.id==id})[0];
+    return "• " + p.name + " × " + cart[id];
+  }).join("\n") + "\nالإجمالي: " + total + " جنيه";
+  $("send").href = ids.length ? "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg) : "#";
+  $("send").style.opacity = ids.length ? 1 : .5;
+}
+document.addEventListener("click", function(e){
+  var t = e.target;
+  if(t.dataset.cat){current=t.dataset.cat;renderFilters();renderGrid()}
+  if(t.dataset.add){cart[t.dataset.add]=(cart[t.dataset.add]||0)+1;renderCart();$("cart").classList.add("open")}
+  if(t.dataset.inc){cart[t.dataset.inc]++;renderCart()}
+  if(t.dataset.dec){if(--cart[t.dataset.dec]<=0)delete cart[t.dataset.dec];renderCart()}
+});
+$("open").onclick = function(){$("cart").classList.add("open")};
+$("close").onclick = function(){$("cart").classList.remove("open")};
+renderFilters();renderGrid();renderCart();
+</script>
+</body>
+</html>
